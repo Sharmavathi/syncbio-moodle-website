@@ -1,0 +1,40 @@
+# ==========================
+# Moodle Data
+# ==========================
+moodledata/
+
+# Database Backups
+*.sql
+
+# Backup folders
+moodle_backup/
+backup/
+
+# Cache
+cache/
+localcache/
+temp/
+sessions/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+vendor/
+
+# Node
+node_modules/
+
+# PHPUnit
+phpunit.xml
+
+# Environment
+.env
